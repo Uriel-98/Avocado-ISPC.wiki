@@ -1,0 +1,5 @@
+- Registro de Usuarios: Permite a los usuarios crear cuentas para acceder a todas las funciones y guardar sus datos de forma segura.
+- Agregar Recetas: Ofrece la posibilidad de agregar recetas manualmente, incluyendo detalles como ingredientes, pasos de preparación, tiempo de cocción, nivel de dificultad, categoría, etc.
+- Búsqueda y Filtrado: Proporciona funciones de búsqueda y filtrado para que los usuarios puedan encontrar recetas específicas según el nombre, ingredientes o categorías ( Se puede filtrar por varias categorías) (Búsqueda: por nombre, ingrediente o categoría, de forma textual)
+- Guardar Recetas Favoritas: Permite a los usuarios guardar recetas en su perfil para acceder fácilmente en el futuro.
+- Categorización de Recetas: Permite a los usuarios organizar recetas en categorías como desayuno, almuerzo, cena, postres, etc.
