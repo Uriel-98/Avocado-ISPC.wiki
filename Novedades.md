@@ -1,5 +1,6 @@
 # Novedades del Sprint 2
--La integrante Emilia RODRIGUEZ MORENO abandono la carrera
+
+- La integrante Emilia RODRIGUEZ MORENO abandono la carrera
 - El grupo esta conformado por los siguientes integrantes:
 Lorena Aylen GIL,
 Florencia Itatí RÍOS, 
