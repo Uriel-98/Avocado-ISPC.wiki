@@ -8,3 +8,4 @@ En este sprint la moral del equipo decayó totalmente, cada miembro tenia proble
 
 # Sprint 2
 ## Retrospective
+En este Sprint se fue  una compañera del grupo debido a la presión de seguir el ritmo y aprender, al equipo le costo realizar la entrega ya que la exigencia de las rúbricas a la par de aprender un lenguaje de cero y ponerlo en práctica jugo en contra. Se trabajo un poco desordenado, la moral cayo ya que nos sentiamos perdidos en temas de conocimientos y tiempo de entrega.
