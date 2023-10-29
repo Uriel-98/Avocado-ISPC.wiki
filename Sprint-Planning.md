@@ -17,6 +17,18 @@ Además se realizaron las siguientes tareas:
 
 ### :date: 07/09 al 29/9
 
+Se realizo una reunión con los miembros del grupo, se revisaron las rúbricas del sprint y se realizó una lista con las tareas a realizar, se revisaron cuales de las funcionalidades eran esperables para este sprint, desarrollar las User Story, los diagramas que se debían presentar Diagrama de Entidad-Relación (DER), Crear Modelo Relacional, Crear Diagrama de Clases y Crear Diagrama de Casos de Uso los cuales se dividieron en 2 grupos para realizar. Se debatió el diseño de la app en Figma.
+* Grupo BD (3) -> DER, modelo relacional, script
+Aylen
+Gastón
+Flor
+* Grupo Front (Diseño) (2) -> Diseño de pantallas
+Tay
+Yani
+* Grupo Backend (3) -> Diagrama de clases, diagrama de casos de uso
+Hernan
+Emi
+Uriel
 
 # :clipboard: Sprint 02 
 
